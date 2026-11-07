@@ -1,0 +1,28 @@
+# Local credentials and private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Experiment outputs and local datasets
+outputs/
+outputs_debug/
+outputs_debug2/
+*.tsv
+LMUData/
+.cache/
+
+# Model files and generated artifacts
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.log
+*.py[cod]
+__pycache__/
+.ipynb_checkpoints/
+vlmeval.egg-info/
+build/
+dist/
